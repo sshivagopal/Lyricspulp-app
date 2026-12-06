@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.LyricsPULP" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#0B57CF</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowBackground">#F6F8FC</item>
+    </style>
+</resources>
